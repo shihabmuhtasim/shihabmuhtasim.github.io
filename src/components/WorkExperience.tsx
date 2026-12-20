@@ -4,6 +4,15 @@ import { Briefcase } from 'lucide-react';
 const WorkExperience = () => {
   const experiences = [
     {
+      title: 'Intern – 4D Gaussian Splatting for Real-Time Avatar Call',
+      company: 'InterDigital, Immersive Video Lab',
+      period: 'March 1, 2027 – August 27, 2027',
+      location: 'Rennes, France',
+      description: 'I’ll help build a real-time avatar pipeline that combines a parametric face model, neural refinement, and 4D Gaussian Splatting to animate facial expressions. I’ll explore how multi-view capture and visibility-aware training can reduce artifacts in areas that cameras struggle to see, especially the mouth and hair. I’ll evaluate the results on recorded sequences and live facial animation.',
+      titleLink: 'https://www.interdigital.com/',
+      companyLink: 'https://www.interdigital.com/',
+    },
+    {
       title: 'Computer Vision Intern',
       company: 'Valesys Digital Architects · Internship',
       period: 'Jun. 2026 – Sep. 2026',

@@ -22,7 +22,7 @@ const CV = () => {
         </button>
         <a
           href="/SHIHAB_CV.pdf"
-          download="Resume_Shihab_Muhtasim_2026.pdf"
+          download="Shihab_Muhtasim_CV.pdf"
           className="inline-flex items-center gap-2 bg-transparent border-2 border-blue-600 hover:bg-blue-50 text-blue-600 font-bold py-3 px-6 rounded-md transition-colors duration-300 transform hover:scale-105"
         >
           <Download className="w-4 h-4" />
