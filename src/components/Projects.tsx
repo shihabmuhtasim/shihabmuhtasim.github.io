@@ -9,6 +9,7 @@ interface Project {
   title: string;
   description: string;
   imageUrl: string;
+  comparisonImageUrl?: string;
   containImage?: boolean;
   githubUrl: string;
   websiteUrl?: string;
@@ -16,6 +17,16 @@ interface Project {
 
 const projects: Project[] = [
   // ── Computer Vision & Image Processing ──
+  {
+    categoryKey: 'cv',
+    categoryLabel: 'Computer Vision',
+    title: 'Adaptive Pass-Through Embodiment in VR',
+    description:
+      'In our team’s Meta Quest 3 project, I built adaptive color correction for the wearer’s real hands. Using Godot and OpenXR, I sampled virtual lighting around tracked hand positions and smoothly adjusted the passthrough tint as the wearer moved between warm and cool light.',
+    imageUrl: '/quest-vr-warm.jpg',
+    comparisonImageUrl: '/quest-vr-cool.jpg',
+    githubUrl: 'https://github.com/shihabmuhtasim/Adaptive-Pass-Through-Embodiment-in-VR',
+  },
   {
     categoryKey: 'cv',
     categoryLabel: 'Computer Vision',
@@ -325,7 +336,8 @@ const Projects = () => {
               <div className="relative overflow-hidden" style={{ height: '192px' }}>
                 <img
                   src={project.imageUrl}
-                  alt={project.title}
+                  alt={project.comparisonImageUrl ? 'The same virtual living room under warm light on the left and cool light on the right' : project.title}
+                  style={project.comparisonImageUrl ? { transform: 'none' } : undefined}
                   className={project.containImage ? 'w-full h-full object-contain bg-white p-3' : 'w-full h-full object-cover transition-transform duration-500 hover:scale-105'}
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
@@ -337,6 +349,17 @@ const Projects = () => {
                     }
                   }}
                 />
+                {project.comparisonImageUrl && (
+                  <>
+                    <img
+                      src={project.comparisonImageUrl}
+                      alt=""
+                      className="absolute inset-0 w-full h-full object-cover"
+                      style={{ clipPath: 'inset(0 0 0 50%)' }}
+                    />
+                    <div className="absolute inset-y-0 left-1/2 w-px bg-white/70" />
+                  </>
+                )}
                 {/* Subtle bottom gradient */}
                 <div
                   className="absolute inset-0 pointer-events-none"
