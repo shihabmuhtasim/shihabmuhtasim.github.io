@@ -22,7 +22,7 @@ const projects: Project[] = [
     categoryLabel: 'Computer Vision',
     title: 'Adaptive Pass-Through Embodiment in VR',
     description:
-      'In our team’s Meta Quest 3 project, I built adaptive color correction for the wearer’s real hands. Using Godot and OpenXR, I sampled virtual lighting around tracked hand positions and smoothly adjusted the passthrough tint as the wearer moved between warm and cool light.',
+      'Developed a passthrough system for Meta Quest 3 using Godot and OpenXR. Users see their own hands and upper body as they pick up objects and draw on a whiteboard in a virtual living room. Adaptive color correction adjusts the live camera view to match the room’s lighting. Ongoing work focuses on reducing latency.',
     imageUrl: '/quest-vr-warm.jpg',
     comparisonImageUrl: '/quest-vr-cool.jpg',
     githubUrl: 'https://github.com/shihabmuhtasim/Adaptive-Pass-Through-Embodiment-in-VR',
